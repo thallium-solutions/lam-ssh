@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile and run every consumer-style Lam test with a ``>=1.18, <5`` lamc."""
+"""Compile and run every consumer-style Lam test with a ``>=5.0, <6`` lamc."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TESTS = pathlib.Path(__file__).resolve().parent
-MIN_COMPILER_VERSION = (1, 18, 0)
+MIN_COMPILER_VERSION = (5, 0, 0)
 VERSION_RE = re.compile(r"^(\d+)\.(\d+)\.(\d+)(?:[-+][0-9A-Za-z.-]+)?$")
 
 
@@ -39,9 +39,9 @@ def require_lamc() -> str:
     if match is None:
         raise SystemExit(f"error: unrecognized lamc version output: {version!r}")
     parsed = (int(match.group(1)), int(match.group(2)), int(match.group(3)))
-    if not (MIN_COMPILER_VERSION <= parsed < (5, 0, 0)):
+    if not (MIN_COMPILER_VERSION <= parsed < (6, 0, 0)):
         raise SystemExit(
-            f"error: @lam/ssh tests require lamc >=1.18, <5; found {version}"
+            f"error: @lam/ssh tests require lamc >=5.0, <6; found {version}"
         )
     return lamc
 

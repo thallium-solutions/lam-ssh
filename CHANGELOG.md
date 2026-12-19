@@ -2,6 +2,14 @@
 
 All notable changes to `@lam/ssh` are documented here.
 
+## [3.1.0] - 2026-12-19
+
+### Changed
+
+- Requires `lamc` 5.0 (`[compatibility] lamc = ">=5.0, <6"`): the compiler
+  written in Lammergeier. No API change. The test runner checks the same
+  range.
+
 ## [3.0.5] - 2026-11-14
 
 ### Tests

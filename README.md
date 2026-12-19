@@ -2,7 +2,7 @@
 
 A typed, production-minded SSH client package for [Lammergeier](https://github.com/thallium-solutions/lammergeier-lang), backed by `golang.org/x/crypto/ssh` v0.55.0.
 
-`@lam/ssh` provides password and Ed25519 private-key authentication, strict host-key verification, separate stdout/stderr command results, cancellation-aware execution, reusable session templates, Ed25519 key utilities, and typed `direct-tcpip` connections. It composes with the `lamcrypto` and `lamcontext` standard-library modules and targets `lamc` 1.18.x.
+`@lam/ssh` provides password and Ed25519 private-key authentication, strict host-key verification, separate stdout/stderr command results, cancellation-aware execution, reusable session templates, Ed25519 key utilities, and typed `direct-tcpip` connections. It composes with the `lamcrypto` and `lamcontext` standard-library modules and targets `lamc` 5.0 or newer (`>=5.0, <6`).
 
 ## Installation
 
@@ -23,7 +23,7 @@ Use `lamc install` when testing the canonical scoped `from @lam/ssh import ...` 
 ### Git
 
 ```bash
-lamc install https://github.com/thallium-solutions/lam-ssh.git@3.0.5
+lamc install https://github.com/thallium-solutions/lam-ssh.git@3.1.0
 ```
 
 Pin a tag or commit in reproducible projects rather than tracking a branch.
@@ -226,7 +226,7 @@ Only `tcp`, `tcp4`, and `tcp6` are accepted by `dial`. Reads are bounded (maximu
 
 ## Development
 
-Tests are entirely offline or bind only to loopback. The runner requires `lamc` 1.18.x and separately exercises the canonical package with one ordinary extlibs root, the flat shim, nested compatibility modules, and a generated scoped dependent with its own `config.lam` and `tag()`:
+Tests are entirely offline or bind only to loopback. The runner requires `lamc` 5.0 or newer (`>=5.0, <6`) and separately exercises the canonical package with one ordinary extlibs root, the flat shim, nested compatibility modules, and a generated scoped dependent with its own `config.lam` and `tag()`:
 
 ```bash
 python3 tests/run_tests.py
