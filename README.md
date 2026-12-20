@@ -1,6 +1,6 @@
 # @lam/ssh
 
-A typed, production-minded SSH client package for [Lammergeier](https://github.com/thallium-solutions/lammergeier-lang), backed by `golang.org/x/crypto/ssh` v0.55.0.
+A typed, production-minded SSH client package for [Lammergeier](https://github.com/thallium-solutions/lammergeier-lang), backed by `golang.org/x/crypto/ssh` v0.61.0.
 
 `@lam/ssh` provides password and Ed25519 private-key authentication, strict host-key verification, separate stdout/stderr command results, cancellation-aware execution, reusable session templates, Ed25519 key utilities, and typed `direct-tcpip` connections. It composes with the `lamcrypto` and `lamcontext` standard-library modules and targets `lamc` 5.0 or newer (`>=5.0, <6`).
 

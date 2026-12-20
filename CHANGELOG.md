@@ -2,6 +2,14 @@
 
 All notable changes to `@lam/ssh` are documented here.
 
+## [3.1.1] - 2026-12-20
+
+### Security
+
+- `golang.org/x/crypto` v0.61.0 (was v0.58.0), with every fix published
+  since (it brings `golang.org/x/net` v0.64.0 and `golang.org/x/sys`
+  v0.51.0); Go 1.26, as lamc 5.1 requires.
+
 ## [3.1.0] - 2026-12-19
 
 ### Changed
